@@ -1,0 +1,517 @@
+{
+  "project": "Firefly Synchrony Mapper",
+  "description": "Detected firefly temporal co-occurrence patterns exported for visualization.",
+  "pattern_count": 18,
+  "patterns": [
+    {
+      "pattern_id": 1,
+      "frame": 0,
+      "timestamp_seconds": 0.0,
+      "group_size": 2,
+      "track_ids": [
+        1,
+        7
+      ],
+      "center": {
+        "x": 1417.5,
+        "y": 572.5
+      },
+      "member_positions": [
+        {
+          "x": 1419,
+          "y": 544
+        },
+        {
+          "x": 1416,
+          "y": 601
+        }
+      ],
+      "image": "outputs/patterns/pattern_001_frame_000000.png"
+    },
+    {
+      "pattern_id": 2,
+      "frame": 23,
+      "timestamp_seconds": 0.767,
+      "group_size": 2,
+      "track_ids": [
+        12,
+        21
+      ],
+      "center": {
+        "x": 831.0,
+        "y": 591.0
+      },
+      "member_positions": [
+        {
+          "x": 845,
+          "y": 618
+        },
+        {
+          "x": 817,
+          "y": 564
+        }
+      ],
+      "image": "outputs/patterns/pattern_002_frame_000023.png"
+    },
+    {
+      "pattern_id": 3,
+      "frame": 38,
+      "timestamp_seconds": 1.267,
+      "group_size": 2,
+      "track_ids": [
+        12,
+        27
+      ],
+      "center": {
+        "x": 845.0,
+        "y": 582.0
+      },
+      "member_positions": [
+        {
+          "x": 844,
+          "y": 547
+        },
+        {
+          "x": 846,
+          "y": 617
+        }
+      ],
+      "image": "outputs/patterns/pattern_003_frame_000038.png"
+    },
+    {
+      "pattern_id": 4,
+      "frame": 53,
+      "timestamp_seconds": 1.767,
+      "group_size": 3,
+      "track_ids": [
+        17,
+        27,
+        42
+      ],
+      "center": {
+        "x": 856.33,
+        "y": 522.0
+      },
+      "member_positions": [
+        {
+          "x": 834,
+          "y": 533
+        },
+        {
+          "x": 891,
+          "y": 486
+        },
+        {
+          "x": 844,
+          "y": 547
+        }
+      ],
+      "image": "outputs/patterns/pattern_004_frame_000053.png"
+    },
+    {
+      "pattern_id": 5,
+      "frame": 69,
+      "timestamp_seconds": 2.3,
+      "group_size": 3,
+      "track_ids": [
+        33,
+        40,
+        41
+      ],
+      "center": {
+        "x": 1442.67,
+        "y": 587.0
+      },
+      "member_positions": [
+        {
+          "x": 1418,
+          "y": 546
+        },
+        {
+          "x": 1415,
+          "y": 605
+        },
+        {
+          "x": 1495,
+          "y": 610
+        }
+      ],
+      "image": "outputs/patterns/pattern_005_frame_000069.png"
+    },
+    {
+      "pattern_id": 6,
+      "frame": 84,
+      "timestamp_seconds": 2.8,
+      "group_size": 2,
+      "track_ids": [
+        45,
+        54
+      ],
+      "center": {
+        "x": 1143.0,
+        "y": 579.0
+      },
+      "member_positions": [
+        {
+          "x": 1140,
+          "y": 618
+        },
+        {
+          "x": 1146,
+          "y": 540
+        }
+      ],
+      "image": "outputs/patterns/pattern_006_frame_000084.png"
+    },
+    {
+      "pattern_id": 7,
+      "frame": 99,
+      "timestamp_seconds": 3.3,
+      "group_size": 2,
+      "track_ids": [
+        57,
+        58
+      ],
+      "center": {
+        "x": 1235.5,
+        "y": 448.0
+      },
+      "member_positions": [
+        {
+          "x": 1266,
+          "y": 462
+        },
+        {
+          "x": 1205,
+          "y": 434
+        }
+      ],
+      "image": "outputs/patterns/pattern_007_frame_000099.png"
+    },
+    {
+      "pattern_id": 8,
+      "frame": 114,
+      "timestamp_seconds": 3.8,
+      "group_size": 7,
+      "track_ids": [
+        17,
+        67,
+        68,
+        69,
+        75,
+        79,
+        80
+      ],
+      "center": {
+        "x": 837.0,
+        "y": 521.43
+      },
+      "member_positions": [
+        {
+          "x": 848,
+          "y": 528
+        },
+        {
+          "x": 810,
+          "y": 535
+        },
+        {
+          "x": 844,
+          "y": 549
+        },
+        {
+          "x": 846,
+          "y": 482
+        },
+        {
+          "x": 862,
+          "y": 540
+        },
+        {
+          "x": 812,
+          "y": 481
+        },
+        {
+          "x": 837,
+          "y": 535
+        }
+      ],
+      "image": "outputs/patterns/pattern_008_frame_000114.png"
+    },
+    {
+      "pattern_id": 9,
+      "frame": 129,
+      "timestamp_seconds": 4.3,
+      "group_size": 3,
+      "track_ids": [
+        72,
+        73,
+        78
+      ],
+      "center": {
+        "x": 1501.0,
+        "y": 615.67
+      },
+      "member_positions": [
+        {
+          "x": 1470,
+          "y": 622
+        },
+        {
+          "x": 1538,
+          "y": 613
+        },
+        {
+          "x": 1495,
+          "y": 612
+        }
+      ],
+      "image": "outputs/patterns/pattern_009_frame_000129.png"
+    },
+    {
+      "pattern_id": 10,
+      "frame": 166,
+      "timestamp_seconds": 5.533,
+      "group_size": 2,
+      "track_ids": [
+        101,
+        102
+      ],
+      "center": {
+        "x": 1185.0,
+        "y": 464.0
+      },
+      "member_positions": [
+        {
+          "x": 1205,
+          "y": 437
+        },
+        {
+          "x": 1165,
+          "y": 491
+        }
+      ],
+      "image": "outputs/patterns/pattern_010_frame_000166.png"
+    },
+    {
+      "pattern_id": 11,
+      "frame": 181,
+      "timestamp_seconds": 6.033,
+      "group_size": 3,
+      "track_ids": [
+        96,
+        109,
+        114
+      ],
+      "center": {
+        "x": 793.0,
+        "y": 552.67
+      },
+      "member_positions": [
+        {
+          "x": 755,
+          "y": 570
+        },
+        {
+          "x": 821,
+          "y": 544
+        },
+        {
+          "x": 803,
+          "y": 544
+        }
+      ],
+      "image": "outputs/patterns/pattern_011_frame_000181.png"
+    },
+    {
+      "pattern_id": 12,
+      "frame": 196,
+      "timestamp_seconds": 6.533,
+      "group_size": 2,
+      "track_ids": [
+        96,
+        109
+      ],
+      "center": {
+        "x": 793.0,
+        "y": 561.0
+      },
+      "member_positions": [
+        {
+          "x": 764,
+          "y": 580
+        },
+        {
+          "x": 822,
+          "y": 542
+        }
+      ],
+      "image": "outputs/patterns/pattern_012_frame_000196.png"
+    },
+    {
+      "pattern_id": 13,
+      "frame": 237,
+      "timestamp_seconds": 7.9,
+      "group_size": 2,
+      "track_ids": [
+        139,
+        146
+      ],
+      "center": {
+        "x": 480.5,
+        "y": 411.5
+      },
+      "member_positions": [
+        {
+          "x": 514,
+          "y": 391
+        },
+        {
+          "x": 447,
+          "y": 432
+        }
+      ],
+      "image": "outputs/patterns/pattern_013_frame_000237.png"
+    },
+    {
+      "pattern_id": 14,
+      "frame": 252,
+      "timestamp_seconds": 8.4,
+      "group_size": 4,
+      "track_ids": [
+        109,
+        160,
+        162,
+        163
+      ],
+      "center": {
+        "x": 831.75,
+        "y": 536.5
+      },
+      "member_positions": [
+        {
+          "x": 823,
+          "y": 546
+        },
+        {
+          "x": 801,
+          "y": 547
+        },
+        {
+          "x": 867,
+          "y": 514
+        },
+        {
+          "x": 836,
+          "y": 539
+        }
+      ],
+      "image": "outputs/patterns/pattern_014_frame_000252.png"
+    },
+    {
+      "pattern_id": 15,
+      "frame": 267,
+      "timestamp_seconds": 8.9,
+      "group_size": 2,
+      "track_ids": [
+        165,
+        170
+      ],
+      "center": {
+        "x": 864.0,
+        "y": 411.5
+      },
+      "member_positions": [
+        {
+          "x": 838,
+          "y": 391
+        },
+        {
+          "x": 890,
+          "y": 432
+        }
+      ],
+      "image": "outputs/patterns/pattern_015_frame_000267.png"
+    },
+    {
+      "pattern_id": 16,
+      "frame": 298,
+      "timestamp_seconds": 9.933,
+      "group_size": 2,
+      "track_ids": [
+        176,
+        180
+      ],
+      "center": {
+        "x": 927.5,
+        "y": 535.5
+      },
+      "member_positions": [
+        {
+          "x": 939,
+          "y": 539
+        },
+        {
+          "x": 916,
+          "y": 532
+        }
+      ],
+      "image": "outputs/patterns/pattern_016_frame_000298.png"
+    },
+    {
+      "pattern_id": 17,
+      "frame": 314,
+      "timestamp_seconds": 10.467,
+      "group_size": 2,
+      "track_ids": [
+        179,
+        184
+      ],
+      "center": {
+        "x": 808.0,
+        "y": 462.0
+      },
+      "member_positions": [
+        {
+          "x": 820,
+          "y": 485
+        },
+        {
+          "x": 796,
+          "y": 439
+        }
+      ],
+      "image": "outputs/patterns/pattern_017_frame_000314.png"
+    },
+    {
+      "pattern_id": 18,
+      "frame": 329,
+      "timestamp_seconds": 10.967,
+      "group_size": 3,
+      "track_ids": [
+        183,
+        186,
+        188
+      ],
+      "center": {
+        "x": 1097.33,
+        "y": 645.0
+      },
+      "member_positions": [
+        {
+          "x": 1103,
+          "y": 627
+        },
+        {
+          "x": 1071,
+          "y": 628
+        },
+        {
+          "x": 1118,
+          "y": 680
+        }
+      ],
+      "image": "outputs/patterns/pattern_018_frame_000329.png"
+    }
+  ]
+}
